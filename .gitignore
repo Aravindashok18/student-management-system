@@ -1,0 +1,6 @@
+*.o
+*.out
+sms
+sms.exe
+students.txt
+.DS_Store
